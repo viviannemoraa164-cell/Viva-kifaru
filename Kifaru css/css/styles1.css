@@ -1,0 +1,40 @@
+body{
+    background-color: darksalmon;
+}
+h1{
+color: black;
+letter-spacing: 30px;
+text-align: center;
+}
+p{
+    text-align: center;
+}
+h2{
+    background-color: brown;
+    color: white;
+    text-align: justify;
+    /* setting the width and the height  */
+    width: 1000px;
+    height:400px ;
+     /* setting the border  */
+     border-left: 10px solid darkblue ;
+     border-top: double black;
+     border-right: solid yellowgreen;
+     border-bottom: solid green;
+     /* setting padding  */
+     padding-top: 50px;
+     padding-bottom: 50px;
+      /* setting margins  */
+      margin-left: 80px;
+      margin-top: 30px;
+      margin-bottom: 50px;
+      
+}
+a{
+    text-decoration:none;
+    background-color: saddlebrown;
+   color: white; 
+   padding: 10px  20px;
+
+
+}

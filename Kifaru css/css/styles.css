@@ -1,0 +1,46 @@
+body{
+    background-color:aqua;
+}
+h1{
+    background-color: coral;
+    color: white;
+    letter-spacing: 20px;
+    word-spacing: 20px;
+}
+p{
+    text-align: center;
+    text-decoration: overline;
+}
+h2{
+    background-color: brown;
+    color: white;
+    /* setting the width and the height   */
+    width: 800px;
+    height: 400px;
+
+
+    /* setting the border */
+    border-left: 10px solid green;
+    border-top: 10px double yellow;
+    border-right: 10px dotted red;
+    border-bottom: 10px groove black;
+    /* setting padding  */
+    padding-top: 50px;
+    padding-left: 50px;
+
+    /* seting margins  */
+margin-left: 50px;
+margin-top: 50px;
+
+}
+a{
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding:10px  20px;
+}
+/* add hover effect */
+align-self:hover{
+    background-color: yellow;
+    color: black;
+}

@@ -1,0 +1,5 @@
+console.log("Hello world")
+console.log("Welcome to modcom")
+console.log("Die by fire")
+console.log("Karma is a bitch")
+console.log("Weekend with s")
